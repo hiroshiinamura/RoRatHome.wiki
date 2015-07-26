@@ -10,6 +10,7 @@ feature branch : サポートブランチ(= 作業用ブランチ)で、派生�
 
 # 作業手順
 各自ローカルリポジトリの master にチェックアウト
+
 git pull （新たに作業用ブランチを切る前に必ずリポジトリを最新化すること）
 git checkout -b <new branch name> (作業ブランチの派生元は必ず master とする)
 git add <file name> or git add -A
