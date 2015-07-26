@@ -12,10 +12,15 @@ feature branch : サポートブランチ(= 作業用ブランチ)で、派生�
 各自ローカルリポジトリの master にチェックアウト
 
 git pull （新たに作業用ブランチを切る前に必ずリポジトリを最新化すること）
+
 git checkout -b <new branch name> (作業ブランチの派生元は必ず master とする)
+
 git add <file name> or git add -A
+
 git commit -m “commit message”
+
 git push
+
 プルリクエスト作成、レビュー依頼。レビュー後、マージ
 
 # ブランチ名の付け方
